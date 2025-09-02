@@ -1,0 +1,65 @@
+.navbar{
+    background-color:hsl(60, 85%, 79%);
+    color: white;
+}
+.collapse{
+    color: white;
+}
+.footer{
+        background-color:hsl(60, 85%, 79%);
+
+}
+
+.image{
+    border-radius: 60px;
+}
+.img2{
+border-style: double;
+}
+.container2{
+    margin: auto;
+}
+
+body{
+    font-family: verdana;
+    text-align: center;
+    background-color:white;
+}
+#container{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    border: 1px solid black;
+}
+
+button{
+    font-size: 1.5rem;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    background-color: hsl(240, 85%, 74%);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover{
+    background-color: hsl(240, 36%, 96%);
+}
+button:active{
+    background-color: hsl(240, 16%, 49%);
+}
+input{
+    font-size: 2rem;
+    width: 150px;
+    text-align: center;
+    font-weight: bold;
+}
+#diceresult{
+    margin: 25px;
+}
+#diceimages img{
+    width: 150px;
+    margin: 5px;
+
+}
